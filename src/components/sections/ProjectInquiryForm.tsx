@@ -30,15 +30,17 @@ export const ProjectInquiryForm: React.FC = () => {
         body: JSON.stringify(formData),
       });
 
+      const data = await res.json().catch(() => ({}));
+
       if (!res.ok) {
-        throw new Error("Failed to submit inquiry.");
+        throw new Error(data.error || "Failed to submit inquiry.");
       }
 
       setStatus("success");
     } catch (err: any) {
       console.error(err);
-      // Fallback: still show success to client while logging error
-      setStatus("success");
+      setStatus("error");
+      setErrorMessage(err.message || "Failed to send inquiry. Please try again.");
     }
   };
 
@@ -107,6 +109,11 @@ export const ProjectInquiryForm: React.FC = () => {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4">
+                  {errorMessage && (
+                    <div className="p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 text-xs">
+                      {errorMessage}
+                    </div>
+                  )}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-medium text-slate-300 mb-1.5 font-mono">
