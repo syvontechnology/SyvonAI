@@ -33,6 +33,13 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 
+# IDEs and Editors
+.idea/
+.vscode/
+
+# AI Agent Local Skills
+.agents/
+
 # OS Metadata
 .DS_Store
 *.suo
