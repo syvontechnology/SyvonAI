@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
             </picture>
             <span className="font-semibold text-base text-white">Syvon</span>
             <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-white/[0.06] text-slate-400 border border-white/[0.06]">
-              syvonai.com
+              ai.syvontechnology.com
             </span>
           </Link>
 
@@ -34,7 +34,14 @@ export const Footer: React.FC = () => {
 
           <div className="pt-2 text-xs text-slate-400">
             A venture of{" "}
-            <span className="text-slate-200 font-medium">Syvon Technologies Pvt Ltd</span>
+            <a
+              href="https://syvontechnology.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-slate-200 font-medium hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-white transition-colors"
+            >
+              Syvon Technologies Pvt Ltd
+            </a>
           </div>
         </div>
 
@@ -102,7 +109,16 @@ export const Footer: React.FC = () => {
             Syvon Group
           </h4>
           <ul className="space-y-2 text-xs text-slate-400">
-            <li className="text-slate-300 font-medium">Syvon Technologies Pvt Ltd</li>
+            <li>
+              <a
+                href="https://syvontechnology.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-slate-300 font-medium hover:text-white transition-colors"
+              >
+                Syvon Technologies Pvt Ltd &nearr;
+              </a>
+            </li>
             <li className="text-slate-500">EV • Renewable Solar • Drones</li>
             <li className="pt-2">
               <a
