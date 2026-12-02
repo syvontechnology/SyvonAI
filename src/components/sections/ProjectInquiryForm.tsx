@@ -76,7 +76,7 @@ export const ProjectInquiryForm: React.FC = () => {
             <div className="pt-4 p-4 rounded-xl bg-black/40 border border-white/[0.06] text-xs space-y-2">
               <div className="text-slate-400 flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-slate-300" />
-                <span>Email: contact@syvonai.com</span>
+                <span>Email: ceo@syvontechnology.com</span>
               </div>
               <div className="text-slate-400 flex items-center gap-2">
                 <Clock className="w-3.5 h-3.5 text-slate-300" />
