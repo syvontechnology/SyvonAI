@@ -10,10 +10,18 @@ export const Footer: React.FC = () => {
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-10 pb-12 border-b border-white/[0.08]">
         {/* Brand Column */}
         <div className="md:col-span-2 space-y-4">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-6 h-6 rounded-md bg-white flex items-center justify-center font-bold text-black text-xs">
-              S
-            </div>
+          <Link href="/" className="flex items-center gap-2.5">
+            <picture className="shrink-0">
+              <source srcSet="/syvon-logo.webp" type="image/webp" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/syvon-logo.png"
+                alt="Syvon Logo"
+                width={24}
+                height={24}
+                className="w-6 h-6 object-contain"
+              />
+            </picture>
             <span className="font-semibold text-base text-white">Syvon</span>
             <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-white/[0.06] text-slate-400 border border-white/[0.06]">
               syvonai.com

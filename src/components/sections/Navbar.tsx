@@ -27,10 +27,18 @@ export const Navbar: React.FC = () => {
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Brand Logo - Minimal, High-Contrast */}
-        <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-7 h-7 rounded-lg bg-white flex items-center justify-center font-bold text-black text-sm">
-            S
-          </div>
+        <Link href="/" className="flex items-center gap-2.5 group">
+          <picture className="shrink-0">
+            <source srcSet="/syvon-logo.webp" type="image/webp" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/syvon-logo.png"
+              alt="Syvon Logo"
+              width={28}
+              height={28}
+              className="w-7 h-7 object-contain"
+            />
+          </picture>
           <span className="font-semibold text-base tracking-tight text-white">
             Syvon
           </span>
